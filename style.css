@@ -1,0 +1,81 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #fff3e0;
+}
+
+/* Header */
+header {
+    background: #e64a19;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 40px;
+    background: #ffe0b2;
+}
+
+/* Food Cards */
+.foods {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 200px;
+    margin: 15px;
+    padding: 10px;
+    background: white;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px gray;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Forms */
+form {
+    width: 300px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    margin: 5px 0;
+    padding: 8px;
+}
+
+button {
+    background: #e64a19;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+}
+
+/* Section spacing */
+section {
+    padding: 20px;
+}
